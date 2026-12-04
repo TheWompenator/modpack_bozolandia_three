@@ -1,0 +1,38 @@
+{
+  "display_name": "Iron Armour",
+  "mode": "default",
+  "research_time": 20,
+  "min_pedestal_tier": 1,
+  "pedestal_tier_mode": "min",
+  "items": [
+    "minecraft:iron_helmet",
+    "minecraft:iron_chestplate",
+    "minecraft:iron_leggings",
+    "minecraft:iron_boots"
+  ],
+  "tags": [],
+  "mods": [],
+  "mod_exceptions": [],
+  "fluids": [],
+  "recipes": [],
+  "dimensions": [],
+  "structures": {
+    "structures": []
+  },
+  "biomes": {
+    "biomes": []
+  },
+  "zones": [],
+  "entities": {
+    "spawnlock": [],
+    "attacklock": [],
+    "interactionlock": [],
+    "modLinked": []
+  },
+  "trades": {
+    "offers": [],
+    "professions": [],
+    "levels": []
+  },
+  "dependencies": []
+}

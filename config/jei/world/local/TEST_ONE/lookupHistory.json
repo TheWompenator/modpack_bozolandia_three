@@ -1,0 +1,12 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"notreepunchingremastered:steel_knife"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"notreepunchingremastered:flint_pickaxe"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"notreepunchingremastered:flint_shard"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"notreepunchingremastered:stone_rock"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:cobblestone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:stone_axe"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:wooden_axe"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cluttered:chocolate_croissant"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"comforts:sleeping_bag_brown"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

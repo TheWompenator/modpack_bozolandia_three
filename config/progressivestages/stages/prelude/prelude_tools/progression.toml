@@ -1,0 +1,6 @@
+# Add grants, revokes, rewards, and challenges here.
+
+[[triggers]]
+type = "craft"
+item = "minecraft:crafting_table"
+count = 1

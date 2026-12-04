@@ -1,0 +1,8 @@
+#Flat angular velocity to apply in radians per second
+# Default: 1.0
+# Range: 0.0 ~ 1.7976931348623157E308
+base = 1.0
+#Additional angular velocity to apply per amplification level
+# Default: 0.5
+# Range: 0.0 ~ 1.7976931348623157E308
+amp = 0.5

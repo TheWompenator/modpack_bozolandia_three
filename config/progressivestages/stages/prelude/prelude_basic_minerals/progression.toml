@@ -1,0 +1,14 @@
+# Add grants, revokes, rewards, and challenges here.
+
+[[triggers]]
+mode = "all_of"
+
+[[triggers.conditions]]
+type = "craft"
+target = "minecraft:iron_pickaxe"
+count = 1
+
+[[triggers.conditions]]
+type = "craft"
+target = "minecraft:torch"
+count = 16

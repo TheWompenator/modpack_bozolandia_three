@@ -1,0 +1,2 @@
+#Also register /stage as a shorter alias of /stagelock. Disable if another mod owns /stage.
+registerStageAlias = true

@@ -1,0 +1,13 @@
+name = "Tom's Livestock Overhaul"
+filename = "tomslivestockoverhaul-1.0.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "aefa61b10f5658e28b1c276f6839e5684925b93a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8650388
+project-id = 1652157

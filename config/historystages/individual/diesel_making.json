@@ -1,0 +1,42 @@
+{
+  "display_name": "Diesel Processing",
+  "mode": "default",
+  "research_time": 20,
+  "min_pedestal_tier": 1,
+  "pedestal_tier_mode": "min",
+  "items": [
+    "createdieselgenerators:diesel_bucket",
+    "createdieselgenerators:biodiesel_bucket",
+    "createdieselgenerators:gasoline_bucket",
+    "tfmg:diesel_bucket",
+    "createdieselgenerators:large_diesel_engine",
+    "createdieselgenerators:huge_diesel_engine",
+    "createdieselgenerators:diesel_engine",
+    "createdieselgenerators:burner"
+  ],
+  "tags": [],
+  "mods": [],
+  "mod_exceptions": [],
+  "fluids": [],
+  "recipes": [],
+  "dimensions": [],
+  "structures": {
+    "structures": []
+  },
+  "biomes": {
+    "biomes": []
+  },
+  "zones": [],
+  "entities": {
+    "spawnlock": [],
+    "attacklock": [],
+    "interactionlock": [],
+    "modLinked": []
+  },
+  "trades": {
+    "offers": [],
+    "professions": [],
+    "levels": []
+  },
+  "dependencies": []
+}

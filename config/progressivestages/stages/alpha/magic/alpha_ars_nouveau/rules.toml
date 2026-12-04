@@ -1,0 +1,7 @@
+[items]
+locked = [
+    "mod:ars_nouveau"
+    ]
+always_unlocked = [
+    "ars_nouveau:archwood_planks"
+]

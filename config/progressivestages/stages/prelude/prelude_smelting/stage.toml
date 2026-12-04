@@ -1,0 +1,16 @@
+[schema]
+version = 4
+
+[stage]
+id = "prelude:smelting"
+display_name = "Smelting"
+description = "Forge ingots of iron with the furnace"
+icon = "minecraft:furnace"
+dependencies = ["prelude:stone_age"]
+dependency_mode = "all"
+dependency_count = 1
+team_stage = false
+
+category = "Core progression"
+
+[display]

@@ -1,0 +1,19 @@
+[schema]
+version = 4
+
+[stage]
+id = "alpha:digital"
+display_name = "Digital"
+description = "Harnese the power of computers"
+icon = "bozolandiathree:digital_frame"
+dependencies = [
+    "alpha:alpha_frames"
+    ]
+
+    
+dependency_mode = "all"
+dependency_count = 1
+team_stage = false
+
+category = "Core progression"
+

@@ -1,0 +1,22 @@
+[schema]
+version = 4
+
+[stage]
+id = "alpha:crystalline_minerals"
+display_name = "Crystalline Minerals"
+description = "Harness the power of crystals"
+icon = "minecraft:diamond"
+dependencies = [
+    "alpha:basic_metallurgy"
+    ]
+
+    
+dependency_mode = "all"
+dependency_count = 1
+team_stage = false
+
+category = "Core progression"
+
+[display]
+x = 385
+y = -346

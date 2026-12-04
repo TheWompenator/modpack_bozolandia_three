@@ -1,0 +1,11 @@
+[schema]
+version = 4
+
+[stage]
+id = "prelude:complex_creations"
+display_name = "Complex Creations"
+description = "Describe this stage"
+icon = "minecraft:stone"
+dependencies = ["prelude:hello_world"]
+dependency_mode = "all"
+dependency_count = 1

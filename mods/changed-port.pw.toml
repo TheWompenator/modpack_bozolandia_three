@@ -1,0 +1,13 @@
+name = "Changed: Port"
+filename = "Changed-m1.21.1-neo-0.15.7.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2d256f30c1c683e33894a65595fbbeb0c7326a9d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9041599
+project-id = 1616478

@@ -1,0 +1,38 @@
+{
+  "display_name": "Mechanical",
+  "mode": "default",
+  "research_time": 20,
+  "min_pedestal_tier": 1,
+  "pedestal_tier_mode": "min",
+  "items": [
+    "bozolandiathree:mechanical_essence",
+    "bozolandiathree:mechanical_frame",
+    "create:andesite_alloy",
+    "create:andesite_casing"
+  ],
+  "tags": [],
+  "mods": [],
+  "mod_exceptions": [],
+  "fluids": [],
+  "recipes": [],
+  "dimensions": [],
+  "structures": {
+    "structures": []
+  },
+  "biomes": {
+    "biomes": []
+  },
+  "zones": [],
+  "entities": {
+    "spawnlock": [],
+    "attacklock": [],
+    "interactionlock": [],
+    "modLinked": []
+  },
+  "trades": {
+    "offers": [],
+    "professions": [],
+    "levels": []
+  },
+  "dependencies": []
+}

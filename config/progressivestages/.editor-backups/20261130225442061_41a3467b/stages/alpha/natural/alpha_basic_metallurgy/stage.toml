@@ -1,0 +1,19 @@
+[schema]
+version = 4
+
+[stage]
+id = "alpha:basic_metallurgy"
+display_name = "Basic Metallurgy"
+description = "Harnese the power of copper and gold"
+icon = "minecraft:blast_furnace"
+dependencies = [
+    "alpha:natural"
+    ]
+
+    
+dependency_mode = "all"
+dependency_count = 1
+team_stage = false
+
+category = "Core progression"
+

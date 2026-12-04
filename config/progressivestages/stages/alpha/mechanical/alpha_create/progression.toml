@@ -1,0 +1,7 @@
+[cost]
+items = ["bozolandiathree:mechanical_frame:32"]
+xp_levels = 0
+xp_points = 0
+cooldown = "2s"
+refund_percent = 0
+bypass_requirements = false

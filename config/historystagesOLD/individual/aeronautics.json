@@ -1,0 +1,37 @@
+{
+  "display_name": "Aeronautics",
+  "mode": "default",
+  "research_time": 20,
+  "min_pedestal_tier": 1,
+  "pedestal_tier_mode": "min",
+  "items": [],
+  "tags": [],
+  "mods": [
+    "aeronautics",
+    "simulated",
+    "offroad"
+  ],
+  "mod_exceptions": [],
+  "fluids": [],
+  "recipes": [],
+  "dimensions": [],
+  "structures": {
+    "structures": []
+  },
+  "biomes": {
+    "biomes": []
+  },
+  "zones": [],
+  "entities": {
+    "spawnlock": [],
+    "attacklock": [],
+    "interactionlock": [],
+    "modLinked": []
+  },
+  "trades": {
+    "offers": [],
+    "professions": [],
+    "levels": []
+  },
+  "dependencies": []
+}

@@ -1,0 +1,13 @@
+name = "DeepNull Reforged (Dank Null) [NeoForge/Fabric]"
+filename = "deepnull-reforged-4.2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "da0b7a53d77c251988829f987612aaa0d0d616f5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8090795
+project-id = 1483277

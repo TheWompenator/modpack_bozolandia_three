@@ -1,0 +1,13 @@
+name = "Easy Diet"
+filename = "tharidia_easydiet-0.1.2-alpha.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d2031b5ee8df40bbabe4c6943c01080e95315bf8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7463630
+project-id = 1419902

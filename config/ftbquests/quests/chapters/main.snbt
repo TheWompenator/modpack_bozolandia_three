@@ -1,0 +1,1429 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "main"
+	group: "1D2712BF0A33403B"
+	id: "4BC526AD432C2E74"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "797B3F2EDE94C43D"
+			rewards: [{
+				command: "/history individual unlock @p crafting_table"
+				icon: {
+					id: "minecraft:crafting_table"
+				}
+				id: "4ABC077B164FA89D"
+				permission_level: 2
+				type: "command"
+			}]
+			size: 3.0d
+			tasks: [{
+				id: "4FBAD9F2578C9906"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["797B3F2EDE94C43D"]
+			icon: {
+				id: "minecraft:wooden_pickaxe"
+			}
+			id: "0DF79CBE9E820889"
+			rewards: [
+				{
+					command: "/history individual unlock @p wood_tools"
+					icon: {
+						id: "minecraft:wooden_pickaxe"
+					}
+					id: "7E97D0AEEE0B3517"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p stick"
+					icon: {
+						id: "minecraft:stick"
+					}
+					id: "7DC980199B36DE26"
+					permission_level: 2
+					type: "command"
+				}
+			]
+			tasks: [{
+				id: "2F8F2E19ADF94439"
+				item: { count: 1, id: "minecraft:crafting_table" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0DF79CBE9E820889"]
+			icon: {
+				id: "minecraft:stone"
+			}
+			id: "7AC960875FB8E1E9"
+			rewards: [
+				{
+					command: "/history individual unlock @p stone_tools"
+					icon: {
+						id: "minecraft:stone_pickaxe"
+					}
+					id: "638BBCBD1708E550"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p furnace"
+					icon: {
+						id: "minecraft:furnace"
+					}
+					id: "2DD8F2E7858D442E"
+					permission_level: 2
+					type: "command"
+				}
+			]
+			tasks: [{
+				id: "3CCCC0A4E6D1B125"
+				item: { count: 1, id: "minecraft:cobblestone" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7AC960875FB8E1E9"]
+			icon: {
+				id: "minecraft:iron_ingot"
+			}
+			id: "32B84B7AC7A3BB7E"
+			rewards: [
+				{
+					command: "/history individual unlock @p iron_tools"
+					icon: {
+						id: "minecraft:iron_pickaxe"
+					}
+					id: "6F97E644B1D9B138"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p iron_armour"
+					icon: {
+						id: "minecraft:iron_chestplate"
+					}
+					id: "396101EED8B80BE4"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p shield"
+					icon: {
+						id: "minecraft:shield"
+					}
+					id: "1745A4F9C03FB037"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p bucket"
+					icon: {
+						id: "minecraft:bucket"
+					}
+					id: "3F98B7A0E8D0A246"
+					permission_level: 2
+					type: "command"
+				}
+			]
+			tasks: [{
+				id: "0133E02AEC960989"
+				item: { count: 1, id: "minecraft:furnace" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7AC960875FB8E1E9"]
+			icon: {
+				id: "minecraft:oak_planks"
+			}
+			id: "769597BDE9291803"
+			rewards: [
+				{
+					command: "/history individual unlock @p stripped_logs"
+					icon: {
+						id: "minecraft:stripped_oak_log"
+					}
+					id: "7CD548A98017F745"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p wooden_stairs"
+					icon: {
+						id: "minecraft:oak_stairs"
+					}
+					id: "1AECC860E24515D6"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p wooden_slabs"
+					icon: {
+						id: "minecraft:oak_slab"
+					}
+					id: "3611C7609E703935"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p signs"
+					icon: {
+						id: "minecraft:oak_sign"
+					}
+					id: "626149925711F81F"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p ladder"
+					icon: {
+						id: "minecraft:ladder"
+					}
+					id: "3DAF8366D32B69E0"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p wooden_fence"
+					icon: {
+						id: "minecraft:oak_fence"
+					}
+					id: "22E7CFAAE52D3E88"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p wooden_gates"
+					icon: {
+						id: "minecraft:oak_fence_gate"
+					}
+					id: "3FC1E6525002750F"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p wooden_trapdoors"
+					icon: {
+						id: "minecraft:oak_trapdoor"
+					}
+					id: "310071847CE8733C"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p wooden_pressure_plates"
+					icon: {
+						id: "minecraft:oak_pressure_plate"
+					}
+					id: "0ECEB1EF502F4E33"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p wooden_buttons"
+					icon: {
+						id: "minecraft:oak_button"
+					}
+					id: "7D21862CC9DF6949"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p wooden_doors"
+					icon: {
+						id: "minecraft:oak_door"
+					}
+					id: "4BD9C94C537285E5"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p wooden_boats"
+					icon: {
+						id: "minecraft:oak_boat"
+					}
+					id: "31B58A5CB822DEBC"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p chests"
+					icon: {
+						id: "minecraft:chest"
+					}
+					id: "46E4D98173930DE2"
+					permission_level: 2
+					type: "command"
+				}
+			]
+			tasks: [{
+				id: "4F49D9BEA283B127"
+				item: { count: 1, id: "minecraft:stone_axe" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0DF79CBE9E820889"]
+			icon: {
+				id: "minecraft:torch"
+			}
+			id: "1E60464CC6040575"
+			rewards: [
+				{
+					command: "/history individual unlock @p torches"
+					icon: {
+						id: "minecraft:torch"
+					}
+					id: "0035BBF87227461D"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p charcoal"
+					icon: {
+						id: "minecraft:charcoal"
+					}
+					id: "68086B9C55CFB340"
+					permission_level: 2
+					type: "command"
+				}
+			]
+			tasks: [{
+				id: "747EBF59E9EAA302"
+				item: { count: 1, id: "minecraft:coal" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1C74E851868B193E"]
+			icon: {
+				id: "bozolandiathree:alpha_frame"
+			}
+			id: "66D93CEDA7ECB53E"
+			rewards: [
+				{
+					command: "/history individual unlock @p alpha_frame"
+					icon: {
+						id: "bozolandiathree:alpha_frame"
+					}
+					id: "2D139EBB1AFCC484"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p mulch"
+					icon: {
+						id: "bozolandiathree:mulch"
+					}
+					id: "7E17830D84E3D8C0"
+					permission_level: 2
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "43BEFD982CCA275C"
+					item: { count: 1, id: "minecraft:granite" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4D2C44778153696C"
+					item: { count: 1, id: "minecraft:diorite" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "67CF5DB391B27373"
+					item: { count: 1, id: "minecraft:andesite" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 11.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"1E60464CC6040575"
+				"32B84B7AC7A3BB7E"
+				"769597BDE9291803"
+			]
+			icon: {
+				id: "minecraft:granite"
+			}
+			id: "1C74E851868B193E"
+			rewards: [
+				{
+					command: "/history individual unlock @p andesite"
+					icon: {
+						id: "minecraft:andesite"
+					}
+					id: "19D8644005F09C3E"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p granite"
+					icon: {
+						id: "minecraft:granite"
+					}
+					id: "772FA11E1A23B929"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p tuff"
+					icon: {
+						id: "minecraft:tuff"
+					}
+					id: "45830602DE0F8B82"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p diorite"
+					icon: {
+						id: "minecraft:diorite"
+					}
+					id: "41BE150397AFE83C"
+					permission_level: 2
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "6E9BA97A16DA9FF4"
+					item: { count: 1, id: "minecraft:iron_pickaxe" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "343DF563EC756DAA"
+					item: { count: 1, id: "minecraft:torch" }
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["66D93CEDA7ECB53E"]
+			icon: {
+				id: "bozolandiathree:digital_frame"
+			}
+			id: "36E51C38068ABFDF"
+			rewards: [
+				{
+					command: "/history individual unlock @p digital"
+					icon: {
+						id: "bozolandiathree:digital_frame"
+					}
+					id: "05C897BEEBD89E26"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p redstone"
+					icon: {
+						id: "minecraft:redstone"
+					}
+					id: "59D8BC6E239E7A3B"
+					permission_level: 2
+					type: "command"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "0C260F443BB4CBE6"
+				item: { count: 1, id: "bozolandiathree:alpha_frame" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["66D93CEDA7ECB53E"]
+			icon: {
+				id: "bozolandiathree:natural_frame"
+			}
+			id: "2621B28ABBAC13D2"
+			rewards: [{
+				command: "/history individual unlock @p natural"
+				icon: {
+					id: "bozolandiathree:natural_frame"
+				}
+				id: "35E1581F538090CB"
+				permission_level: 2
+				type: "command"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "17ABF26DCBB5EE61"
+				item: { count: 1, id: "bozolandiathree:alpha_frame" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["66D93CEDA7ECB53E"]
+			icon: {
+				id: "bozolandiathree:mechanical_frame"
+			}
+			id: "01E30A3AD43186C3"
+			rewards: [{
+				command: "/history individual unlock @p mechanical"
+				icon: {
+					id: "bozolandiathree:mechanical_frame"
+				}
+				id: "28037C5BC0E58B85"
+				permission_level: 2
+				type: "command"
+			}]
+			tasks: [{
+				count: 8L
+				id: "31644CA031A45C8E"
+				item: { count: 1, id: "bozolandiathree:alpha_frame" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["66D93CEDA7ECB53E"]
+			icon: {
+				id: "bozolandiathree:magic_frame"
+			}
+			id: "7CB1E298B0A89AE6"
+			rewards: [
+				{
+					command: "/history individual unlock @p magic"
+					icon: {
+						id: "bozolandiathree:magic_frame"
+					}
+					id: "4E8226BDB9861D9F"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p lapis"
+					icon: {
+						id: "minecraft:lapis_lazuli"
+					}
+					id: "6E1560F332D3EDE3"
+					permission_level: 2
+					type: "command"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "751C760A2FAC6938"
+				item: { count: 1, id: "bozolandiathree:alpha_frame" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["01E30A3AD43186C3"]
+			icon: {
+				id: "create:hand_crank"
+			}
+			id: "4E43539984EF4595"
+			rewards: [{
+				command: "/history individual unlock @p hand_powered_machines"
+				icon: {
+					id: "create:hand_crank"
+				}
+				id: "0CE1B5F930073E1F"
+				permission_level: 2
+				type: "command"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "78B08BA4F64392AF"
+				item: { count: 1, id: "bozolandiathree:mechanical_frame" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2621B28ABBAC13D2"]
+			icon: {
+				id: "minecraft:blast_furnace"
+			}
+			id: "7D1FF3CA9C64B3D2"
+			rewards: [
+				{
+					command: "/history individual unlock @p copper"
+					icon: {
+						id: "minecraft:copper_ingot"
+					}
+					id: "292BCA5F3610563D"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p blast_furnace"
+					icon: {
+						id: "minecraft:blast_furnace"
+					}
+					id: "05977BC54A3444EA"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p gold"
+					icon: {
+						id: "minecraft:gold_ingot"
+					}
+					id: "67706CB566EB6169"
+					permission_level: 2
+					type: "command"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "047BB683563A6D51"
+				item: { count: 1, id: "bozolandiathree:natural_frame" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2621B28ABBAC13D2"]
+			icon: {
+				id: "naturalist:bushmeat"
+			}
+			id: "5AD3AED7017A2614"
+			rewards: [
+				{
+					command: "/history individual unlock @p farmers_delight"
+					icon: {
+						id: "farmersdelight:roast_chicken_block"
+					}
+					id: "761C53795C0C03BC"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p smoker"
+					icon: {
+						id: "minecraft:smoker"
+					}
+					id: "5EBC766A45F4A469"
+					permission_level: 2
+					type: "command"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "76DD71079CAAD906"
+				item: { count: 1, id: "bozolandiathree:natural_frame" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4E43539984EF4595"]
+			icon: {
+				id: "create:water_wheel"
+			}
+			id: "570CA747DA2F5451"
+			rewards: [{
+				command: "/history individual unlock @p small_water_wheel"
+				icon: {
+					id: "create:water_wheel"
+				}
+				id: "55FF1A8C18F91F01"
+				permission_level: 2
+				type: "command"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "0BDD566D6FD69835"
+				item: { count: 1, id: "bozolandiathree:mechanical_frame" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["570CA747DA2F5451"]
+			icon: {
+				id: "create:belt_connector"
+			}
+			id: "4DE493ABE3D01920"
+			rewards: [{
+				command: "/history individual unlock @p automated_movement"
+				icon: {
+					id: "dndecor:belt_connector"
+				}
+				id: "66EB242D1CE467C3"
+				permission_level: 2
+				type: "command"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "5ED697DA55913C7C"
+				item: { count: 1, id: "bozolandiathree:mechanical_frame" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["570CA747DA2F5451"]
+			icon: {
+				id: "create:large_water_wheel"
+			}
+			id: "0F75E259352EE005"
+			rewards: [{
+				command: "/history individual unlock @p large_water_wheel"
+				icon: {
+					id: "create:large_water_wheel"
+				}
+				id: "7008ED5B89992C09"
+				permission_level: 2
+				type: "command"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 2L
+				id: "3C04AA3B11D29B60"
+				item: { count: 1, id: "bozolandiathree:mechanical_frame" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"570CA747DA2F5451"
+				"2A03763DCF8BE830"
+			]
+			icon: {
+				id: "create:blaze_burner"
+			}
+			id: "7D0676CDF368BE98"
+			rewards: [{
+				command: "/history individual unlock @p mixed_heating"
+				icon: {
+					id: "create:blaze_burner"
+				}
+				id: "7AB0295FC15F3D91"
+				permission_level: 2
+				type: "command"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "30D8038604218FE5"
+				item: { count: 1, id: "bozolandiathree:mechanical_frame" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["522401A790E9C6BA"]
+			icon: {
+				id: "simulated:white_symmetric_sail"
+			}
+			id: "08BAF1ACF68F5DAC"
+			rewards: [{
+				command: "/history individual unlock @p windmill"
+				icon: {
+					id: "create:white_sail"
+				}
+				id: "776F30342D0762D1"
+				permission_level: 2
+				type: "command"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "721586903DB0169D"
+				item: { count: 1, id: "bozolandiathree:mechanical_frame" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7D0676CDF368BE98"]
+			icon: {
+				id: "create:blaze_cake"
+			}
+			id: "188026DDF8C4A37B"
+			rewards: [{
+				command: "/history individual unlock @p blaze_cakes"
+				icon: {
+					id: "create:blaze_cake"
+				}
+				id: "568725931E38B9FA"
+				permission_level: 2
+				type: "command"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "417C182D3B45FA58"
+				item: { count: 1, id: "bozolandiathree:mechanical_frame" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7D0676CDF368BE98"
+				"4DE493ABE3D01920"
+			]
+			icon: {
+				id: "create:brass_ingot"
+			}
+			id: "196B3E23CAAF32A5"
+			rewards: [{
+				command: "/history individual unlock @p brass_age"
+				icon: {
+					id: "create:brass_ingot"
+				}
+				id: "66F5226AD826F818"
+				permission_level: 2
+				type: "command"
+			}]
+			size: 2.0d
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "20BB80FD77A2B33B"
+				item: { count: 1, id: "bozolandiathree:mechanical_frame" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7D1FF3CA9C64B3D2"]
+			icon: {
+				id: "minecraft:diamond"
+			}
+			id: "7B12328F8BD780E3"
+			rewards: [
+				{
+					command: "/history individual unlock @p diamonds"
+					icon: {
+						id: "minecraft:diamond"
+					}
+					id: "186ED7F5B42FC5E4"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p emeralds"
+					icon: {
+						id: "minecraft:emerald"
+					}
+					id: "6B3495A5FDFF8508"
+					permission_level: 2
+					type: "command"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "4EB66FAF1697AD8D"
+				item: { count: 1, id: "bozolandiathree:natural_frame" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7B12328F8BD780E3"]
+			icon: {
+				id: "minecraft:obsidian"
+			}
+			id: "2A03763DCF8BE830"
+			rewards: [
+				{
+					command: "/history individual unlock @p obsidian"
+					icon: {
+						id: "minecraft:obsidian"
+					}
+					id: "640E5202AAB0C7E7"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p nether"
+					icon: {
+						id: "minecraft:netherrack"
+					}
+					id: "282BE97EA99D1C8A"
+					permission_level: 2
+					type: "command"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "1B783606490395FC"
+				item: { count: 1, id: "bozolandiathree:natural_frame" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["36E51C38068ABFDF"]
+			icon: {
+				id: "computercraft:computer_normal"
+			}
+			id: "20B1ED084FA5AA46"
+			rewards: [{
+				command: "/history individual unlock @p basic_computers"
+				icon: {
+					id: "computercraft:computer_normal"
+				}
+				id: "32073FC70E150D5E"
+				permission_level: 2
+				type: "command"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "046C92E3D2EAD180"
+				item: { count: 1, id: "bozolandiathree:digital_frame" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7CB1E298B0A89AE6"]
+			icon: {
+				id: "ars_nouveau:novice_spell_book"
+			}
+			id: "4867C75C3A930955"
+			rewards: [{
+				command: "/history individual unlock @p ars_nouveau"
+				icon: {
+					id: "ars_nouveau:novice_spell_book"
+				}
+				id: "35B40E9C3C83ACEE"
+				permission_level: 2
+				type: "command"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "16B228C712045BFB"
+				item: { count: 1, id: "bozolandiathree:magic_frame" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"4867C75C3A930955"
+				"2A03763DCF8BE830"
+			]
+			icon: {
+				id: "minecraft:enchanting_table"
+			}
+			id: "4AD2D906FCC6EC8F"
+			rewards: [
+				{
+					command: "/history individual unlock @p enchanting_table"
+					icon: {
+						id: "minecraft:enchanting_table"
+					}
+					id: "54311E1E042DD842"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p enchantment_books"
+					icon: {
+						components: {
+							"minecraft:stored_enchantments": {
+								levels: {
+									"minecraft:mending": 1
+								}
+							}
+						}
+						id: "minecraft:enchanted_book"
+					}
+					id: "1B8FD3317B0C8F96"
+					permission_level: 2
+					type: "command"
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					consume_items: true
+					count: 8L
+					id: "4A8CA5CCCC6CD37A"
+					item: { count: 1, id: "bozolandiathree:magic_frame" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "2B64BB00A313BA2A"
+					item: { count: 1, id: "bozolandiathree:natural_frame" }
+					type: "item"
+				}
+			]
+			x: 21.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"20B1ED084FA5AA46"
+				"08BAF1ACF68F5DAC"
+			]
+			icon: {
+				id: "simulated:physics_assembler"
+			}
+			id: "570986C01602F6FC"
+			rewards: [{
+				command: "/history individual unlock @p aeronautics"
+				icon: {
+					id: "simulated:physics_assembler"
+				}
+				id: "6C5E2AC024469180"
+				permission_level: 2
+				type: "command"
+			}]
+			size: 2.0d
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "3BF7F473A6170AAF"
+					item: { count: 1, id: "bozolandiathree:digital_frame" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "5A55DCF1B2BB943E"
+					item: { count: 1, id: "bozolandiathree:mechanical_frame" }
+					type: "item"
+				}
+			]
+			x: 26.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0F75E259352EE005"]
+			icon: {
+				id: "create:gearbox"
+			}
+			id: "522401A790E9C6BA"
+			rewards: [
+				{
+					command: "/history individual unlock @p shaft_handling"
+					icon: {
+						id: "create:gearbox"
+					}
+					id: "113E694FDDC42874"
+					permission_level: 2
+					type: "command"
+				}
+				{
+					command: "/history individual unlock @p redstone"
+					icon: {
+						id: "minecraft:redstone"
+					}
+					id: "568E37F986BA9EEA"
+					permission_level: 2
+					type: "command"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "10D27BC0410B1323"
+				item: { count: 1, id: "bozolandiathree:mechanical_frame" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["20B1ED084FA5AA46"]
+			icon: {
+				id: "computercraft:turtle_normal"
+			}
+			id: "2A2B73CA47F6E382"
+			rewards: [{
+				command: "/history individual unlock @p turtles"
+				icon: {
+					id: "computercraft:turtle_normal"
+				}
+				id: "7B14D680DDC82688"
+				permission_level: 2
+				type: "command"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "02F91B7B959C69E5"
+				item: { count: 1, id: "bozolandiathree:digital_frame" }
+				type: "item"
+			}]
+			x: 25.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["20B1ED084FA5AA46"]
+			icon: {
+				id: "computercraft:computer_advanced"
+			}
+			id: "78803B1D1FE2B698"
+			rewards: [{
+				command: "/history individual unlock @p advanced_computers"
+				icon: {
+					id: "computercraft:computer_advanced"
+				}
+				id: "5B54538B53442C35"
+				permission_level: 2
+				type: "command"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "4752D32B7F234F33"
+				item: { count: 1, id: "bozolandiathree:digital_frame" }
+				type: "item"
+			}]
+			x: 25.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"78803B1D1FE2B698"
+				"2A2B73CA47F6E382"
+			]
+			icon: {
+				id: "computercraft:turtle_advanced"
+			}
+			id: "6ADC284738CED492"
+			rewards: [{
+				command: "/history individual unlock @p advanced_turtles"
+				icon: {
+					id: "computercraft:turtle_advanced"
+				}
+				id: "513094F3A382FA15"
+				permission_level: 2
+				type: "command"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 4L
+				id: "098AF2F44431F7DC"
+				item: { count: 1, id: "bozolandiathree:digital_frame" }
+				type: "item"
+			}]
+			x: 27.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["78803B1D1FE2B698"]
+			icon: {
+				id: "computercraft:pocket_computer_normal"
+			}
+			id: "48333FC28EA9CA13"
+			rewards: [{
+				command: "/history individual unlock @p phones"
+				icon: {
+					id: "computercraft:pocket_computer_normal"
+				}
+				id: "4C5E52CF048736D3"
+				permission_level: 2
+				type: "command"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 8L
+				id: "21F3638212EDF48F"
+				item: { count: 1, id: "bozolandiathree:digital_frame" }
+				type: "item"
+			}]
+			x: 27.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["48333FC28EA9CA13"]
+			icon: {
+				id: "computercraft:pocket_computer_advanced"
+			}
+			id: "2291B8CC9D7BDDB0"
+			rewards: [{
+				command: "/history individual unlock @p advanced_phones"
+				icon: {
+					id: "computercraft:pocket_computer_advanced"
+				}
+				id: "5EB86AF92825E549"
+				permission_level: 2
+				type: "command"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "2366B2009F489775"
+				item: { count: 1, id: "bozolandiathree:digital_frame" }
+				type: "item"
+			}]
+			x: 29.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["570986C01602F6FC"]
+			icon: {
+				id: "simulated:red_portable_engine"
+			}
+			id: "16500218E4BC1DC5"
+			rewards: [{
+				command: "/history individual unlock @p portable_engines"
+				icon: {
+					id: "simulated:red_portable_engine"
+				}
+				id: "7D5FE4232D52F21D"
+				permission_level: 2
+				type: "command"
+			}]
+			tasks: [{
+				consume_items: true
+				count: 16L
+				id: "59419FA2612E3A61"
+				item: { count: 1, id: "bozolandiathree:mechanical_frame" }
+				type: "item"
+			}]
+			x: 28.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["196B3E23CAAF32A5"]
+			icon: {
+				id: "create:schedule"
+			}
+			id: "2242EC28C43B68A1"
+			rewards: [{
+				command: "/history individual unlock @p basic_trains"
+				icon: {
+					id: "create:schedule"
+				}
+				id: "50F6756BD015F8C7"
+				type: "command"
+			}]
+			tasks: [{
+				count: 8L
+				id: "45892867DD6EECEB"
+				item: { count: 1, id: "bozolandiathree:mechanical_frame" }
+				type: "item"
+			}]
+			x: 26.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["7A6E2BED14F473C5"]
+			icon: {
+				id: "tfmg:oil_deposit"
+			}
+			id: "5B6995A0822C1C06"
+			rewards: [{
+				command: "/history individual unlock @p fracking"
+				icon: {
+					id: "tfmg:oil_deposit"
+				}
+				id: "550D8868F79A4931"
+				type: "command"
+			}]
+			size: 2.0d
+			tasks: [
+				{
+					count: 16L
+					id: "5DC0FE3B1D51DBEC"
+					item: { count: 1, id: "bozolandiathree:mechanical_frame" }
+					type: "item"
+				}
+				{
+					id: "569D24648D57F291"
+					item: { count: 1, id: "create:wrench" }
+					type: "item"
+				}
+				{
+					id: "7E2D05ECAB2A87A2"
+					item: { count: 1, id: "create:goggles" }
+					type: "item"
+				}
+				{
+					id: "55BA160AD3285636"
+					points: false
+					type: "xp"
+					value: 20L
+				}
+			]
+			x: 31.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2242EC28C43B68A1"]
+			icon: {
+				id: "create:track_signal"
+			}
+			id: "394A35AD76ABF791"
+			rewards: [{
+				command: "/history individual unlock @p advanced_trains"
+				icon: {
+					id: "create:track_signal"
+				}
+				id: "520FD69C3B33D9E2"
+				type: "command"
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "593729B766B83F53"
+					item: { count: 1, id: "bozolandiathree:mechanical_frame" }
+					type: "item"
+				}
+				{
+					id: "7784A8CEA6F73959"
+					item: { count: 1, id: "create:schedule" }
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "286ED84878D5BC28"
+					item: { count: 1, id: "create:track" }
+					type: "item"
+				}
+				{
+					id: "5E4C5921C0E0EE46"
+					item: { count: 1, id: "create:railway_casing" }
+					type: "item"
+				}
+			]
+			x: 28.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["196B3E23CAAF32A5"]
+			icon: {
+				id: "create:zinc_ingot"
+			}
+			id: "060A6981C8619B07"
+			rewards: [{
+				count: 10
+				id: "176BCC5D6EB6EBFB"
+				item: {
+					count: 1
+					id: "create:zinc_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "56FDB665B0C9F281"
+					item: { count: 1, id: "create:zinc_ingot" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7F62EB601A175FD4"
+					item: { count: 1, id: "bozolandiathree:mechanical_frame" }
+					type: "item"
+				}
+			]
+			x: 26.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["060A6981C8619B07"]
+			id: "7A6E2BED14F473C5"
+			tasks: [
+				{
+					id: "0DD383930304DA9A"
+					item: { count: 1, id: "createdieselgenerators:oil_scanner" }
+					type: "item"
+				}
+				{
+					id: "0EC95261F1240A52"
+					type: "checkmark"
+				}
+			]
+			x: 28.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"5B6995A0822C1C06"
+				"16500218E4BC1DC5"
+			]
+			icon: {
+				id: "createdieselgenerators:diesel_engine"
+			}
+			id: "0EC01C7056AF39CC"
+			rewards: [{
+				command: "/history individual unlock @p diesel_processing"
+				icon: {
+					id: "createdieselgenerators:diesel_engine"
+				}
+				id: "5C8AAA9BA471D956"
+				type: "command"
+			}]
+			tasks: [{
+				count: 8L
+				id: "003AF5AD1694F952"
+				item: { count: 1, id: "bozolandiathree:mechanical_frame" }
+				type: "item"
+			}]
+			x: 34.0d
+			y: -2.0d
+		}
+	]
+}

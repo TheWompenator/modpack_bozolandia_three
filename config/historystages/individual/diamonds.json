@@ -1,0 +1,57 @@
+{
+  "display_name": "Diamonds",
+  "mode": "default",
+  "research_time": 20,
+  "min_pedestal_tier": 1,
+  "pedestal_tier_mode": "min",
+  "items": [
+    "minecraft:diamond_ore",
+    "minecraft:deepslate_diamond_ore",
+    "minecraft:diamond_block",
+    "minecraft:diamond",
+    "minecraft:diamond_sword",
+    "minecraft:diamond_shovel",
+    "minecraft:diamond_pickaxe",
+    "minecraft:diamond_axe",
+    "minecraft:diamond_hoe",
+    "minecraft:diamond_helmet",
+    "minecraft:diamond_chestplate",
+    "minecraft:diamond_boots",
+    "minecraft:diamond_leggings",
+    "minecraft:diamond_horse_armor",
+    "changed:diamond_upper_abdomen_armor",
+    "changed:diamond_lower_abdomen_armor",
+    "changed:diamond_quadrupedal_leggings",
+    "changed:diamond_quadrupedal_boots",
+    "aether:diamond_gloves",
+    "create_compat_core:diamond_dust",
+    "farmersdelight:diamond_knife",
+    "createaddition:diamond_grit",
+    "createaddition:diamond_grit_sandpaper"
+  ],
+  "tags": [],
+  "mods": [],
+  "mod_exceptions": [],
+  "fluids": [],
+  "recipes": [],
+  "dimensions": [],
+  "structures": {
+    "structures": []
+  },
+  "biomes": {
+    "biomes": []
+  },
+  "zones": [],
+  "entities": {
+    "spawnlock": [],
+    "attacklock": [],
+    "interactionlock": [],
+    "modLinked": []
+  },
+  "trades": {
+    "offers": [],
+    "professions": [],
+    "levels": []
+  },
+  "dependencies": []
+}

@@ -1,0 +1,12 @@
+[[triggers]]
+mode = "any_of"
+
+[[triggers.conditions]]
+type = "craft"
+target = "minecraft:stone_axe"
+count = 1
+
+[[triggers.conditions]]
+type = "craft"
+target = "minecraft:iron_axe"
+count = 1

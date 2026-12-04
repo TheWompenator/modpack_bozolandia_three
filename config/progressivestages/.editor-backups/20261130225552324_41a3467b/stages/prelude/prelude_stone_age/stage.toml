@@ -1,0 +1,18 @@
+[schema]
+version = 4
+
+[stage]
+id = "prelude:stone_age"
+display_name = "Stone Age"
+description = "Unlock the power of cobblestone creations!"
+icon = "minecraft:stone"
+dependencies = ["prelude:tools"]
+dependency_mode = "all"
+dependency_count = 1
+team_stage = false
+
+category = "Core progression"
+
+[display]
+x = 739
+y = 821

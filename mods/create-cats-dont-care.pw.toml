@@ -1,0 +1,13 @@
+name = "Create: Cats Don't Care (CCDC)"
+filename = "create-cats-dont-care-1.0.0+1.21.1+neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2ac2b7f87b6ea3b3a174fd6b75e4011104988e1f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9286219
+project-id = 1550052

@@ -1,0 +1,13 @@
+name = "Freshness"
+filename = "freshness-1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "02aebbeab2a17874acf58818a2400f24f885bf55"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8547483
+project-id = 1633319

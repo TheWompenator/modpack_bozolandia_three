@@ -1,0 +1,22 @@
+[schema]
+version = 4
+
+[stage]
+id = "alpha:magic"
+display_name = "Magic"
+description = "Harnese the power of magic"
+icon = "bozolandiathree:magic_frame"
+dependencies = [
+    "alpha:alpha_frames"
+    ]
+
+    
+dependency_mode = "all"
+dependency_count = 1
+team_stage = false
+
+category = "Core progression"
+
+[display]
+x = 619
+y = -71

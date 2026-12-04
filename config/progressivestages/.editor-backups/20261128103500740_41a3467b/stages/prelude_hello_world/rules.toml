@@ -1,0 +1,5 @@
+[items]
+locked = [
+    "minecraft:crafting_table",
+    "#minecraft:planks"
+]

@@ -1,0 +1,13 @@
+name = "Stagelock"
+filename = "stagelock-0.1.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "869ac24649bef660aa88345d35ea463f697ee5c7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9641671
+project-id = 1735456

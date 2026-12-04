@@ -1,0 +1,17 @@
+[schema]
+version = 4
+
+[stage]
+id = "alpha:alpha_frames"
+display_name = "Alpha Frames"
+description = "Advance to the Alpha tier of science technology!"
+icon = "bozolandiathree:alpha_frame"
+dependencies = [
+    "prelude:basic_minerals"
+    ]
+dependency_mode = "all"
+dependency_count = 1
+team_stage = false
+
+category = "Core progression"
+

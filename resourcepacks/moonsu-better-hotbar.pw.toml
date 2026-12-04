@@ -1,0 +1,13 @@
+name = "[Moonsu] Better Hotbar"
+filename = "[Moonsu] Better Hotbar 2.0.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "30e6b48cbd243c6edce9823ac62a0cc068197012"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6047255
+project-id = 1008266

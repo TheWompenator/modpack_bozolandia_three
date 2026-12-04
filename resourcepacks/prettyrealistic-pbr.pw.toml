@@ -1,0 +1,13 @@
+name = "PrettyRealistic PBR - Free 32x Version"
+filename = "Pretty Realistic v0.45 [32x] Free.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "456ea6a74e686ea74ea9720e1e10e9f92e36bb5a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9161141
+project-id = 934263

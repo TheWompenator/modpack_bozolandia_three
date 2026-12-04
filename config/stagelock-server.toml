@@ -1,0 +1,74 @@
+[bypass]
+	#Players in creative mode ignore all restrictions.
+	creativeBypass = true
+	#Players in spectator mode ignore all restrictions.
+	spectatorBypass = true
+	#Players with at least this permission level ignore all restrictions. 0 disables the bypass.
+	# Default: 0
+	# Range: 0 ~ 4
+	opBypassLevel = 0
+
+[stages]
+	#Where team-scoped stages get team membership from.
+	#AUTO picks the best installed provider (FTB Teams if present), falling back to VANILLA scoreboard teams.
+	#Allowed Values: AUTO, FTBTEAMS, VANILLA, NONE
+	teamProvider = "AUTO"
+	#Stages given to fake players (machines, automation), as "<name or uuid>=stage1,stage2".
+	#Use "*=..." to set the stages for any fake player that has no explicit entry.
+	fakePlayers = []
+	#How a stage's "requires" (from its definition) is handled when it is granted.
+	#GRANT_PARENTS also grants missing prerequisites; REFUSE skips the grant; IGNORE grants it anyway.
+	#Allowed Values: GRANT_PARENTS, REFUSE, IGNORE
+	dependencyMode = "GRANT_PARENTS"
+	#When stage definitions exist: rules that mention an undefined stage are rejected (true) or only warned about (false).
+	strictStages = false
+
+[items]
+	#What happens when a player mines while holding a tool they may not use (action "mine").
+	#BARE_HAND mines as if the hand were empty; DENY prevents breaking blocks at all.
+	#Allowed Values: BARE_HAND, DENY
+	restrictedToolMining = "BARE_HAND"
+	#Inventories are rechecked whenever they change. Items inserted without marking the inventory changed
+	#(/give, some mods) are caught by a full recheck every this many ticks. 0 disables the periodic recheck.
+	# Default: 20
+	# Range: 0 ~ 1200
+	inventoryRescanTicks = 20
+	#Players may pick up and carry any locked item, whatever its rules say about "pickup" and "hold".
+	#Every other action (use, place, equip, ...) stays blocked until the item unlocks.
+	pickupAnyItem = false
+
+[world]
+	#Players who log in inside a dimension they may not enter are moved to the world spawn.
+	evictOnLogin = true
+
+[recipes]
+	#Recipe gating for machines with no player present (furnaces, campfires, crafters).
+	#OWNER uses the stages of the player who placed the block; ALLOW never gates them; DENY always blocks locked recipes.
+	#Allowed Values: OWNER, ALLOW, DENY
+	automationPolicy = "OWNER"
+	#With automationPolicy = OWNER: what to do for machines nobody owns (placed before this mod, or by non-players).
+	#Allowed Values: ALLOW, DENY
+	unownedPolicy = "ALLOW"
+	#Recipe lookups made by other mods' machines and grids where no player or owner can be found.
+	#ALLOW keeps them working; DENY blocks every recipe that is locked by any rule.
+	#Allowed Values: ALLOW, DENY
+	contextlessPolicy = "ALLOW"
+
+[viewers]
+	#Which recipe viewer (JEI/REI/EMI) entries are hidden because they show an item or fluid the player may not see.
+	#SLOT: hide an entry when one of its slots can only show hidden things (a slot that cycles through
+	#  hidden and visible options keeps the entry visible).
+	#STRICT: hide an entry when any slot shows anything hidden, even as one of several options.
+	#OUTPUT: only hide recipes whose result is hidden (StageLock 0.1.2 and older).
+	#Allowed Values: SLOT, STRICT, OUTPUT
+	recipeHiding = "SLOT"
+	#Recipe viewers hide a mob's loot page until the player has killed that mob once.
+	#Kills are read from the player's vanilla statistics, so mobs killed before this was turned on count.
+	#Works with Just Enough Resources, EMI Loot and Advanced Loot Info; without one of them it does nothing.
+	mobLootDiscovery = false
+
+[messages]
+	#Minimum ticks between repeated restriction messages to the same player.
+	# Default: 60
+	# Range: 0 ~ 1200
+	messageCooldownTicks = 60

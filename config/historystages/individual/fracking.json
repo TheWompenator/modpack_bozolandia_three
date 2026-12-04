@@ -1,0 +1,45 @@
+{
+  "display_name": "Fracking",
+  "mode": "default",
+  "research_time": 20,
+  "min_pedestal_tier": 1,
+  "pedestal_tier_mode": "min",
+  "items": [],
+  "tags": [],
+  "mods": [
+    "createdieselgenerators"
+  ],
+  "mod_exceptions": [
+    "createdieselgenerators:oil_scanner",
+    "createdieselgenerators:large_diesel_engine",
+    "createdieselgenerators:huge_diesel_engine",
+    "createdieselgenerators:diesel_engine",
+    "createdieselgenerators:burner",
+    "createdieselgenerators:biodiesel_bucket",
+    "createdieselgenerators:diesel_bucket",
+    "createdieselgenerators:gasoline_bucket",
+    "createdieselgenerators:ethanol_bucket"
+  ],
+  "fluids": [],
+  "recipes": [],
+  "dimensions": [],
+  "structures": {
+    "structures": []
+  },
+  "biomes": {
+    "biomes": []
+  },
+  "zones": [],
+  "entities": {
+    "spawnlock": [],
+    "attacklock": [],
+    "interactionlock": [],
+    "modLinked": []
+  },
+  "trades": {
+    "offers": [],
+    "professions": [],
+    "levels": []
+  },
+  "dependencies": []
+}

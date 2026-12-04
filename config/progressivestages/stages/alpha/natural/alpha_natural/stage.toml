@@ -1,0 +1,20 @@
+[schema]
+version = 4
+
+[stage]
+id = "alpha:natural"
+display_name = "Natural"
+description = "Harnese the power of nature"
+icon = "bozolandiathree:natural_frame"
+dependencies = [
+    "alpha:alpha_frames"
+    ]
+
+    
+dependency_mode = "all"
+dependency_count = 1
+team_stage = false
+
+category = "Core progression"
+
+[display]

@@ -1,0 +1,6 @@
+# Add grants, revokes, rewards, and challenges here.
+
+[[triggers]]
+type = "mine"
+block = "minecraft:coal_ore"
+count = 1

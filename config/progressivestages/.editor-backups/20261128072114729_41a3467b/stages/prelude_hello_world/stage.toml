@@ -1,0 +1,11 @@
+[schema]
+version = 4
+
+[stage]
+id = "prelude:hello_world"
+display_name = "Hello, World!"
+description = "Begin your adventure in Bozolandia by getting a log"
+icon = "minecraft:dirt"
+
+[guide]
+how_to_unlock = "Break a tree log with your hands"

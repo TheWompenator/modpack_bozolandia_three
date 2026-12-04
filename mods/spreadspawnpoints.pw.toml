@@ -1,0 +1,13 @@
+name = "Spread Spawnpoints"
+filename = "spreadspawnpoints-neoforge-1.1.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NSuTfWct/versions/71JEhBs9/spreadspawnpoints-neoforge-1.1.0-1.21.1.jar"
+hash-format = "sha512"
+hash = "c0655d7ca8b3aaec3eec899d60f560c7f43be137b5967a816ad9dc838aec61d3797c11de58656922f1167382cb9682fb2ac7cc8907340e75d123eb768e4bf3ba"
+
+[update]
+[update.modrinth]
+mod-id = "NSuTfWct"
+version = "71JEhBs9"

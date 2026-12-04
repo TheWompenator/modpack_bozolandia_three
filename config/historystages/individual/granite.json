@@ -1,0 +1,41 @@
+{
+  "display_name": "Granite",
+  "mode": "default",
+  "research_time": 20,
+  "min_pedestal_tier": 1,
+  "pedestal_tier_mode": "min",
+  "items": [
+    "minecraft:granite",
+    "minecraft:polished_granite",
+    "minecraft:granite_wall",
+    "minecraft:polished_granite_stairs",
+    "minecraft:polished_granite_slab",
+    "minecraft:granite_stairs",
+    "minecraft:granite_slab"
+  ],
+  "tags": [],
+  "mods": [],
+  "mod_exceptions": [],
+  "fluids": [],
+  "recipes": [],
+  "dimensions": [],
+  "structures": {
+    "structures": []
+  },
+  "biomes": {
+    "biomes": []
+  },
+  "zones": [],
+  "entities": {
+    "spawnlock": [],
+    "attacklock": [],
+    "interactionlock": [],
+    "modLinked": []
+  },
+  "trades": {
+    "offers": [],
+    "professions": [],
+    "levels": []
+  },
+  "dependencies": []
+}

@@ -1,0 +1,6 @@
+#Show restricted items under their hidden name (e.g. "Unfamiliar Item") everywhere: tooltips, hotbar, Jade.
+hideNames = true
+#List the missing stages in the tooltip of restricted items.
+showRequirementsInTooltip = true
+#Draw a padlock on locked items in inventories and recipe viewers.
+showLockIcon = true

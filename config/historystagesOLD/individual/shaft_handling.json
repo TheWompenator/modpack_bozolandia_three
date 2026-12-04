@@ -1,0 +1,46 @@
+{
+  "display_name": "Shaft Handling",
+  "mode": "default",
+  "research_time": 20,
+  "min_pedestal_tier": 1,
+  "pedestal_tier_mode": "min",
+  "items": [
+    "create:andesite_encased_shaft",
+    "create:wrench",
+    "create:vertical_gearbox",
+    "create:goggles",
+    "create:andesite_encased_cogwheel",
+    "create:clutch",
+    "create:adjustable_chain_gearshift",
+    "create:encased_chain_drive",
+    "create:gearshift",
+    "create:speedometer",
+    "create:stressometer",
+    "create:gearbox"
+  ],
+  "tags": [],
+  "mods": [],
+  "mod_exceptions": [],
+  "fluids": [],
+  "recipes": [],
+  "dimensions": [],
+  "structures": {
+    "structures": []
+  },
+  "biomes": {
+    "biomes": []
+  },
+  "zones": [],
+  "entities": {
+    "spawnlock": [],
+    "attacklock": [],
+    "interactionlock": [],
+    "modLinked": []
+  },
+  "trades": {
+    "offers": [],
+    "professions": [],
+    "levels": []
+  },
+  "dependencies": []
+}

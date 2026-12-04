@@ -1,0 +1,22 @@
+[schema]
+version = 4
+
+[stage]
+id = "alpha:computer_craft"
+display_name = "Computer Craft"
+description = "Harnese the power of lua programming"
+icon = "cc_tweaked:computer"
+dependencies = [
+    "alpha:digital"
+    ]
+
+    
+dependency_mode = "all"
+dependency_count = 1
+team_stage = false
+
+category = "Core progression"
+
+[display]
+x = 1089
+y = -234

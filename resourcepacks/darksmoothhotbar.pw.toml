@@ -1,0 +1,13 @@
+name = "Dark Smooth Hotbar"
+filename = "Dark Smooth Hotbar 1.2.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7f2e6c1f6d38b7d5064a50451c33335ee3fe3c9a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8404062
+project-id = 1604506

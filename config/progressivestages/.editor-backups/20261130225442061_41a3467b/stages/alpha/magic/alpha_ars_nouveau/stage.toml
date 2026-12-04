@@ -1,0 +1,19 @@
+[schema]
+version = 4
+
+[stage]
+id = "alpha:ars_nouveau"
+display_name = "Ars Nouveau"
+description = "Harnese the power of Ars Nouveau"
+icon = "ars_noveau:novice_spell_book"
+dependencies = [
+    "alpha:magic"
+    ]
+
+    
+dependency_mode = "all"
+dependency_count = 1
+team_stage = false
+
+category = "Core progression"
+

@@ -1,0 +1,44 @@
+{
+  "display_name": "Advanced Trains",
+  "mode": "default",
+  "research_time": 20,
+  "min_pedestal_tier": 1,
+  "pedestal_tier_mode": "min",
+  "items": [
+    "create:track_signal",
+    "create:track_observer",
+    "dramaticdoors:tall_create_train_door",
+    "create:train_trapdoor",
+    "createdeco:andesite_hull",
+    "createdeco:iron_hull",
+    "createdeco:brass_hull",
+    "createdeco:copper_hull",
+    "createdeco:industrial_iron_hull",
+    "createdeco:zinc_hull"
+  ],
+  "tags": [],
+  "mods": [],
+  "mod_exceptions": [],
+  "fluids": [],
+  "recipes": [],
+  "dimensions": [],
+  "structures": {
+    "structures": []
+  },
+  "biomes": {
+    "biomes": []
+  },
+  "zones": [],
+  "entities": {
+    "spawnlock": [],
+    "attacklock": [],
+    "interactionlock": [],
+    "modLinked": []
+  },
+  "trades": {
+    "offers": [],
+    "professions": [],
+    "levels": []
+  },
+  "dependencies": []
+}

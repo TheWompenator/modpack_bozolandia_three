@@ -1,0 +1,37 @@
+================================================================
+  History Stages - Diagnostic Report
+================================================================
+  Generated:      2026-12-03 12:19:35
+  History Stages: 6.2.0-1.21.1
+  Minecraft:      1.21.1
+  NeoForge:       21.1.268
+  Compat mods:    accessories 1.1.0-beta.48+1.21.1, create 6.0.10, curios 9.6.1+1.21.1, emi 1.1.24+1.21.1+neoforge, ftbquests 2101.1.39, ftbteams 2101.1.12, jade 15.10.6+neoforge, lootr 1.21.1-1.11.38.127
+  API addons:     none
+
+  Stages loaded:  0 global, 64 individual
+  Issues:         0 errors, 0 warnings, 0 notes
+
+================================================================
+  ERRORS AND WARNINGS
+================================================================
+
+  None.
+
+================================================================
+  NOTES
+================================================================
+
+  None.
+
+================================================================
+  CONFIG (CHANGED FROM DEFAULT)
+================================================================
+
+  [gameplay.toml] 0 of 63 changed
+  [visual.toml] 0 of 79 changed
+
+================================================================
+  Written on every server start by History Stages. Attach it to bug reports,
+  together with the stage files named above.
+  Stage files: config/historystages/global/ and config/historystages/individual/
+================================================================

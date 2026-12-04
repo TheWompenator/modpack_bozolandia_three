@@ -1,0 +1,20 @@
+[schema]
+version = 4
+
+[stage]
+id = "prelude:basic_minerals"
+display_name = "Basic Minerals"
+description = "Harvest Basic Minerals"
+icon = "minecraft:granite"
+dependencies = [
+    "prelude:torches",
+    "prelude:iron_age",
+    "prelude:woodworking"
+    ]
+dependency_mode = "all"
+dependency_count = 1
+team_stage = false
+
+category = "Core progression"
+
+[display]

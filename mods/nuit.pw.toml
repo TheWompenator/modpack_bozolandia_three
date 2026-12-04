@@ -1,0 +1,13 @@
+name = "Nuit"
+filename = "nuit-neoforge-1.0.0-beta.6+mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1ad1e15ff6cdc480a114215d6c0af23a6cb3cdee"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8891287
+project-id = 408209

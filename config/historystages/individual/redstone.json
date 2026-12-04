@@ -1,0 +1,43 @@
+{
+  "display_name": "Redstone",
+  "mode": "default",
+  "research_time": 20,
+  "min_pedestal_tier": 1,
+  "pedestal_tier_mode": "min",
+  "items": [
+    "minecraft:redstone",
+    "minecraft:repeater",
+    "minecraft:comparator",
+    "create:redstone_link",
+    "minecraft:redstone_block",
+    "minecraft:redstone_lamp",
+    "minecraft:sticky_piston",
+    "minecraft:piston",
+    "minecraft:tripwire_hook"
+  ],
+  "tags": [],
+  "mods": [],
+  "mod_exceptions": [],
+  "fluids": [],
+  "recipes": [],
+  "dimensions": [],
+  "structures": {
+    "structures": []
+  },
+  "biomes": {
+    "biomes": []
+  },
+  "zones": [],
+  "entities": {
+    "spawnlock": [],
+    "attacklock": [],
+    "interactionlock": [],
+    "modLinked": []
+  },
+  "trades": {
+    "offers": [],
+    "professions": [],
+    "levels": []
+  },
+  "dependencies": []
+}

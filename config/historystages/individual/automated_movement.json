@@ -1,0 +1,58 @@
+{
+  "display_name": "Automated Movement",
+  "mode": "default",
+  "research_time": 20,
+  "min_pedestal_tier": 1,
+  "pedestal_tier_mode": "min",
+  "items": [
+    "dndecor:belt_connector",
+    "create:chute",
+    "create:andesite_funnel",
+    "create:andesite_tunnel",
+    "create:chain_conveyor",
+    "create:package_frogport",
+    "create:white_postbox",
+    "create:orange_postbox",
+    "create:magenta_postbox",
+    "create:light_blue_postbox",
+    "create:yellow_postbox",
+    "create:lime_postbox",
+    "create:pink_postbox",
+    "create:gray_postbox",
+    "create:black_postbox",
+    "create:red_postbox",
+    "create:green_postbox",
+    "create:brown_postbox",
+    "create:blue_postbox",
+    "create:purple_postbox",
+    "create:cyan_postbox",
+    "create:light_gray_postbox",
+    "create:factory_gauge",
+    "create:stock_ticker"
+  ],
+  "tags": [],
+  "mods": [],
+  "mod_exceptions": [],
+  "fluids": [],
+  "recipes": [],
+  "dimensions": [],
+  "structures": {
+    "structures": []
+  },
+  "biomes": {
+    "biomes": []
+  },
+  "zones": [],
+  "entities": {
+    "spawnlock": [],
+    "attacklock": [],
+    "interactionlock": [],
+    "modLinked": []
+  },
+  "trades": {
+    "offers": [],
+    "professions": [],
+    "levels": []
+  },
+  "dependencies": []
+}

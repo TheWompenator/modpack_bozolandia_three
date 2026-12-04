@@ -1,0 +1,10 @@
+[schema]
+version = 4
+
+[stage]
+id = "hidden:hidden"
+display_name = "Hidden"
+description = ""
+icon = "minecraft:stone"
+# hidden = true
+

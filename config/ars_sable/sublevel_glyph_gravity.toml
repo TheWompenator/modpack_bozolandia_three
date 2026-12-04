@@ -1,0 +1,8 @@
+#Flat level of force to apply
+# Default: 8.0
+# Range: 0.0 ~ 1.7976931348623157E308
+base = 8.0
+#Additional force to apply per amplification level
+# Default: 2.0
+# Range: 0.0 ~ 1.7976931348623157E308
+amp = 2.0

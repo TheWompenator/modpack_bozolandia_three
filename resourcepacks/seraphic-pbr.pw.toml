@@ -1,0 +1,13 @@
+name = "Seraphic PBR"
+filename = "Seraphic PBR - R4 B2.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "649713e93a3b4cf82dd92527ae3533c552f83cb7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7540841
+project-id = 1306810

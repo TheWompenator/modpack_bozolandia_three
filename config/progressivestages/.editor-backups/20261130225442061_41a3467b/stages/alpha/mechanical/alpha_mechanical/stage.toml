@@ -1,0 +1,19 @@
+[schema]
+version = 4
+
+[stage]
+id = "alpha:mechanical"
+display_name = "Mechanical"
+description = "Harnese the power of mechanical energy"
+icon = "bozolandiathree:mechanical_frame"
+dependencies = [
+    "alpha:alpha_frames"
+    ]
+
+    
+dependency_mode = "all"
+dependency_count = 1
+team_stage = false
+
+category = "Core progression"
+

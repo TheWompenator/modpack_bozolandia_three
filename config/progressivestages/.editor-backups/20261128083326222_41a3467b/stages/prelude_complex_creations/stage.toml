@@ -1,0 +1,8 @@
+[schema]
+version = 4
+
+[stage]
+id = "prelude:complex_creations"
+display_name = "Complex Creations"
+description = "Describe this stage"
+icon = "minecraft:stone"

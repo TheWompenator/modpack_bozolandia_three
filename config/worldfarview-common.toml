@@ -1,0 +1,22 @@
+#Horizontal radius covered by the quad tree
+# Default: 65536
+# Range: 128 ~ 29999984
+quadTreeRadius = 65536
+#Maximum adaptive quad tree depth
+# Default: 21
+# Range: 1 ~ 25
+quadTreeDepth = 21
+#Distance used to fade in terrain beyond the vanilla render distance
+# Default: 320
+# Range: 0 ~ 32768
+fadeDistance = 320
+#If true, server sends generator/seed info for client-side generation. Otherwise quad trees are generated server-side.
+clientSide = false
+#Reject quad tree requests above this radius
+# Default: 29999984
+# Range: 128 ~ 29999984
+maxRadius = 29999984
+#Reject quad tree requests above this depth
+# Default: 22
+# Range: 1 ~ 25
+maxDepth = 22

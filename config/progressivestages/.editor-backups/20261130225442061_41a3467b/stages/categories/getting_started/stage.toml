@@ -1,0 +1,12 @@
+[schema]
+version = 4
+
+[stage]
+id = "prelude:getting_started"
+display_name = "Getting started"
+description = "Begin your adventure in Bozolandia by getting a log"
+icon = "minecraft:oak_log"
+team_stage = false
+category = "Core progression"
+[guide]
+how_to_unlock = "Break a tree log with your hands"

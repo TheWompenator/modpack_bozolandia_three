@@ -1,0 +1,8 @@
+# Add grants, revokes, rewards, and challenges here.
+
+[[grants]]
+id = "prelude:hello_world/grant_mx01z58h"
+repeat = "once"
+scope = "player"
+priority = 0
+condition = { type = "mine", id = "#minecraft:logs" }

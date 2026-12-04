@@ -1,0 +1,8 @@
+# Add grants, revokes, rewards, and challenges here.
+
+[[grants]]
+id = "prelude:woodworking/grant"
+repeat = "once"
+scope = "player"
+priority = 0
+condition = { type = "mine", id = "minecraft:coal" }

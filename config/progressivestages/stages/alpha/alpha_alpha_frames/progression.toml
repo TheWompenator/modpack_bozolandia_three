@@ -1,0 +1,19 @@
+# Add grants, revokes, rewards, and challenges here.
+
+[[triggers]]
+mode = "any_of"
+
+[[triggers.conditions]]
+type = "mine"
+target = "minecraft:andesite"
+count = 8
+
+[[triggers.conditions]]
+type = "mine"
+target = "minecraft:granite"
+count = 8
+
+[[triggers.conditions]]
+type = "mine"
+target = "minecraft:diorite"
+count = 8

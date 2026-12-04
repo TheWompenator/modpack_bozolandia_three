@@ -1,0 +1,20 @@
+[schema]
+version = 4
+
+[stage]
+id = "prelude:iron_age"
+display_name = "Iron Age"
+description = "Travel the world with the power of iron!"
+icon = "minecraft:iron_ingot"
+dependencies = [
+    "prelude:smelting"
+    ]
+dependency_mode = "all"
+dependency_count = 1
+team_stage = false
+
+category = "Core progression"
+
+[display]
+x = 504
+y = 372

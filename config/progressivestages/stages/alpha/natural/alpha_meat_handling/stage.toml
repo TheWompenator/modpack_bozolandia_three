@@ -1,0 +1,20 @@
+[schema]
+version = 4
+
+[stage]
+id = "alpha:meat_handling"
+display_name = "Meat Handling"
+description = "Cook and eat meats"
+icon = "minecraft:smoker"
+dependencies = [
+    "alpha:natural"
+    ]
+
+    
+dependency_mode = "all"
+dependency_count = 1
+team_stage = false
+
+category = "Core progression"
+
+[display]

@@ -1,0 +1,230 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "challenges"
+	group: "1D2712BF0A33403B"
+	id: "65F1C624381FE795"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "biomesoplenty:rose"
+			}
+			id: "70638DEE412E1CA1"
+			rewards: [{
+				id: "1F702ADD6B4F9F26"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				entity: "minecraft:iron_golem"
+				id: "42B7C1A01EB6DC76"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			id: "5C530062A413DBB5"
+			rewards: [
+				{
+					id: "2A2F1327AEE7CE93"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "7FD94CA00B0C33BE"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "13C20FB630957268"
+					item: {
+						count: 1
+						id: "minecraft:wither_rose"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:wither"
+				icon: {
+					id: "minecraft:wither_skeleton_skull"
+				}
+				id: "351E5F00795A21F7"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:block/nether_portal"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "374CCEEAB443B4A8"
+			rewards: [{
+				id: "53B17F96B49E0900"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.5d
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "7A0942F9393C125B"
+				type: "dimension"
+			}]
+			x: -1.5d
+			y: -5.25d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/entity/end_portal.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "55233807588E1AC8"
+			rewards: [{
+				id: "58B2151D020750CE"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.5d
+			tasks: [{
+				dimension: "minecraft:the_end"
+				icon: {
+					components: {
+						"ftbquests:icon": "minecraft:textures/entity/end_portal.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "5C0ABC573521087A"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			id: "1358715850D95A6F"
+			size: 1.5d
+			tasks: [{
+				dimension: "aether:the_aether"
+				icon: {
+					components: {
+						"ftbquests:icon": "aether:block/miscellaneous/aether_portal"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "160FE7B5C941C21E"
+				type: "dimension"
+			}]
+			x: 1.5d
+			y: -5.25d
+		}
+		{
+			id: "224A7C2B3E26DAD0"
+			rewards: [
+				{
+					id: "4D0E4303DB19219D"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "655EBA6E4C190563"
+					item: {
+						count: 1
+						id: "minecraft:dragon_head"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "16EAC40A581BCBE0"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_golden_apple"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				icon: {
+					id: "simplehats:dragonskullender"
+				}
+				id: "75871FDA6829B3F8"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			id: "16D5EBE09FE2C6E6"
+			rewards: [{
+				id: "2928083354005BD3"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				entity: "minecraft:elder_guardian"
+				icon: {
+					id: "minecraft:wet_sponge"
+				}
+				id: "482FE18298724691"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "27B162313135CD49"
+			rewards: [
+				{
+					id: "1964463CB98D1B75"
+					type: "xp_levels"
+					xp_levels: 15
+				}
+				{
+					id: "66F781897F4F04AB"
+					item: {
+						count: 1
+						id: "minecraft:sculk_sensor"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "12520D1C60B36CB4"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:warden"
+				icon: {
+					id: "minecraft:sculk_shrieker"
+				}
+				id: "00239876476C478C"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+	]
+}

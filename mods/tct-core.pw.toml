@@ -1,0 +1,13 @@
+name = "TCT Core"
+filename = "tctcore-2.3-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a5384428a223cd255c2ed55b4bfc3363635e280d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8623154
+project-id = 1060479

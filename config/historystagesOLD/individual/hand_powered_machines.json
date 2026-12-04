@@ -1,0 +1,44 @@
+{
+  "display_name": "Hand Powered Machines",
+  "mode": "default",
+  "research_time": 20,
+  "min_pedestal_tier": 1,
+  "pedestal_tier_mode": "min",
+  "items": [
+    "create:shaft",
+    "create:cogwheel",
+    "create:large_cogwheel",
+    "create:mechanical_mixer",
+    "create:mechanical_press",
+    "create:hand_crank",
+    "create:depot",
+    "create:millstone",
+    "create:mechanical_drill",
+    "create:mechanical_saw"
+  ],
+  "tags": [],
+  "mods": [],
+  "mod_exceptions": [],
+  "fluids": [],
+  "recipes": [],
+  "dimensions": [],
+  "structures": {
+    "structures": []
+  },
+  "biomes": {
+    "biomes": []
+  },
+  "zones": [],
+  "entities": {
+    "spawnlock": [],
+    "attacklock": [],
+    "interactionlock": [],
+    "modLinked": []
+  },
+  "trades": {
+    "offers": [],
+    "professions": [],
+    "levels": []
+  },
+  "dependencies": []
+}

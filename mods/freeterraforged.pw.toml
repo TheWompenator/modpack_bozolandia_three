@@ -1,0 +1,13 @@
+name = "FreeTerraForged"
+filename = "freeterraforged-1.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "83ca8bd7c6a5c4d4fabb135a5edcc958f14e4b6c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8911572
+project-id = 1576275

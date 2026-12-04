@@ -1,0 +1,25 @@
+[items]
+locked = [
+    "#minecraft:wooden_stairs",
+    "minecraft:ladders",
+    "#minecraft:wooden_fences",
+    "#minecraft:fence_gates",
+    "#minecraft:wooden_slabs",
+    "#minecraft:wooden_signs",
+    "#minecraft:beds",
+    "#minecraft:wooden_doors",
+    "#minecraft:wooden_trapdoors",
+    "#minecraft:wooden_buttons",
+    "#minecraft:wooden_pressure_plates",
+    "minecraft:chest",
+    "minecraft:stripped_oak_log",
+    "minecraft:stripped_spruce_log",
+    "minecraft:stripped_birch_log",
+    "minecraft:stripped_jungle_log",
+    "minecraft:stripped_acacia_log",
+    "minecraft:stripped_dark_oak_log",
+    "minecraft:stripped_mangrove_log",
+    "minecraft:stripped_cherry_log",
+    "minecraft:stripped_crimson_stem",
+    "minecraft:stripped_warped_stem"
+    ]

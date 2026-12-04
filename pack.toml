@@ -1,0 +1,13 @@
+name = "BozolandiaThree"
+author = "IsaiahE"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "bad052ab79dd5d39f6d58647a47d5550036938fc539ae1f9250d65c7271ee2ca"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

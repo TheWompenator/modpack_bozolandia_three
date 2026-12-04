@@ -1,0 +1,14 @@
+[items]
+locked = [
+    "minecraft:iron_pickaxe",
+    "minecraft:iron_axe",
+    "minecraft:iron_shovel",
+    "minecraft:iron_sword",
+    "minecraft:shield",
+    "minecraft:bucket",
+    "minecraft:shears",
+    "minecraft:iron_helmet",
+    "minecraft:iron_chestplate",
+    "minecraft:iron_leggings",
+    "minecraft:iron_boots",
+    ]
